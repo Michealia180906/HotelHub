@@ -1,3 +1,5 @@
+@244452492886241 bsk tolong cbk ganti di admin operassionalnya pakek kode ini ak cobak di laravel biasa muncul kok gambarnya di user 
+
 <x-app-layout>
     <style>
         body {
@@ -55,8 +57,8 @@
                 <div class="hotel-image relative h-52 overflow-hidden">
 
                     @if($gambar)
-                        <img src="{{ asset($gambar->path) }}"
-                             class="w-full h-full object-cover">
+                       <img src="{{ asset('storage/' . $gambar->path) }}"
+                        class="w-full h-full object-cover">
                     @else
                         <div class="w-full h-full bg-gradient-to-br from-gray-200 to-gray-300
                                     flex items-center justify-center text-gray-500 italic text-sm">

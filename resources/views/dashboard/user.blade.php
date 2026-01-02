@@ -1,3 +1,4 @@
+
 <x-app-layout>
 
     <!-- ================= MAIN CONTENT ================= -->
@@ -11,7 +12,7 @@
                     p-8">
 
             <h1 class="text-3xl font-extrabold text-blue-700 mb-6 tracking-wide">
-                Penginapan Hotelku
+                Penginapan HotelHub
             </h1>
 
             <!-- HERO -->
@@ -69,7 +70,7 @@
             <!-- LIST -->
             <div>
                 <h2 class="text-2xl font-bold text-gray-800 mb-6">
-                    Hasil Pencarian Hotel
+                    Hotel Yang Direkomendasikan
                 </h2>
 
                 <div id="hotel-list"
@@ -78,150 +79,111 @@
         </div>
     </div>
 
-    
-        <!-- ================= VALUE SECTION ================= -->
-<section class="bg-white py-20 mt-24">
-    <div class="max-w-7xl mx-auto px-6">
+    <!-- ================= VALUE SECTION ================= -->
+    <section class="bg-white py-20 mt-24">
+        <div class="max-w-7xl mx-auto px-6">
 
-        <div class="text-center mb-14">
-            <h2 class="text-3xl font-bold text-blue-700 mb-3">
-                Kenapa Memilih HotelHub?
-            </h2>
-            <p class="text-gray-600 max-w-2xl mx-auto">
-                Kami hadir untuk memberikan pengalaman booking hotel
-                yang lebih mudah, aman, dan nyaman untuk semua orang.
-            </p>
+            <div class="text-center mb-14 animate-fade-up">
+                <h2 class="text-3xl font-bold text-blue-700 mb-3">
+                    Kenapa Memilih HotelHub?
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Kami hadir untuk memberikan pengalaman booking hotel
+                    yang lebih mudah, aman, dan nyaman.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+                <!-- CARD -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center
+                            hover:-translate-y-3 hover:shadow-2xl
+                            active:scale-95 cursor-pointer
+                            transition-all duration-300 group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition">
+                        ⚡
+                    </div>
+                    <h4 class="font-semibold text-lg mb-2">
+                        Proses Cepat
+                    </h4>
+                    <p class="text-gray-600 text-sm">
+                        Booking hotel hanya dalam beberapa langkah.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center
+                            hover:-translate-y-3 hover:shadow-2xl
+                            active:scale-95 cursor-pointer
+                            transition-all duration-300 group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition">
+                        🔒
+                    </div>
+                    <h4 class="font-semibold text-lg mb-2">
+                        Aman & Terpercaya
+                    </h4>
+                    <p class="text-gray-600 text-sm">
+                        Sistem keamanan terbaik untuk kamu.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg p-8 text-center
+                            hover:-translate-y-3 hover:shadow-2xl
+                            active:scale-95 cursor-pointer
+                            transition-all duration-300 group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition">
+                        🏨
+                    </div>
+                    <h4 class="font-semibold text-lg mb-2">
+                        Pilihan Lengkap
+                    </h4>
+                    <p class="text-gray-600 text-sm">
+                        Ribuan hotel di seluruh Indonesia.
+                    </p>
+                </div>
+
+            </div>
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
-
-            <!-- ITEM 1 -->
-            <div class="bg-white rounded-2xl shadow-lg p-8
-                        hover:shadow-xl transition text-center">
-                <div class="text-4xl mb-4">⚡</div>
-                <h4 class="font-semibold text-lg mb-2">
-                    Proses Cepat
-                </h4>
-                <p class="text-gray-600 text-sm">
-                    Booking hotel hanya dalam beberapa langkah
-                    tanpa proses yang rumit.
-                </p>
-            </div>
-
-            <!-- ITEM 2 -->
-            <div class="bg-white rounded-2xl shadow-lg p-8
-                        hover:shadow-xl transition text-center">
-                <div class="text-4xl mb-4">🔒</div>
-                <h4 class="font-semibold text-lg mb-2">
-                    Aman & Terpercaya
-                </h4>
-                <p class="text-gray-600 text-sm">
-                    Data dan transaksi kamu dilindungi
-                    dengan sistem keamanan terbaik.
-                </p>
-            </div>
-
-            <!-- ITEM 3 -->
-            <div class="bg-white rounded-2xl shadow-lg p-8
-                        hover:shadow-xl transition text-center">
-                <div class="text-4xl mb-4">🏨</div>
-                <h4 class="font-semibold text-lg mb-2">
-                    Pilihan Lengkap
-                </h4>
-                <p class="text-gray-600 text-sm">
-                    Ribuan hotel dan penginapan di seluruh
-                    Indonesia tersedia untuk kamu.
-                </p>
-            </div>
-
-        </div>
-    </div>
-</section>
+    </section>
 
     <!-- ================= FOOTER ================= -->
     <footer class="bg-white border-t mt-24">
-        <div class="max-w-7xl mx-auto px-6 py-16
+        <div class="max-w-7xl mx-auto px-6 py-14
                     grid grid-cols-1 md:grid-cols-3 gap-12 text-gray-600">
 
-            <!-- LEFT -->
             <div>
                 <h2 class="text-2xl font-bold text-blue-700 mb-4">
                     HotelHub
                 </h2>
-
-                <p class="leading-relaxed">
-                    HotelHub adalah platform booking hotel yang membantu kamu
-                    menemukan penginapan terbaik dengan proses cepat, aman,
-                    dan nyaman di seluruh Indonesia.
+                <p>
+                    Platform booking hotel dengan pengalaman premium.
                 </p>
-
-                <p class="italic text-sm text-gray-400 mt-4">
-                    Making your stay easier, one booking at a time.
-                </p>
-
-                <button class="mt-6 px-6 py-2 text-blue-700 border border-blue-200
-                               rounded-xl hover:bg-blue-50 transition">
-                    Tentang Tim Kami
-                </button>
             </div>
 
-            <!-- MIDDLE -->
             <div>
                 <h4 class="font-semibold text-gray-800 mb-4">
                     Layanan
                 </h4>
-
                 <ul class="space-y-2">
-                    <li class="hover:text-blue-600 transition cursor-pointer">
-                        Booking Hotel
-                    </li>
-                    <li class="hover:text-blue-600 transition cursor-pointer">
-                        Promo & Diskon
-                    </li>
-                    <li class="hover:text-blue-600 transition cursor-pointer">
-                        Bantuan Pelanggan
-                    </li>
+                    <li class="hover:text-blue-600 transition cursor-pointer">Booking Hotel</li>
+                    <li class="hover:text-blue-600 transition cursor-pointer">Promo</li>
+                    <li class="hover:text-blue-600 transition cursor-pointer">Bantuan</li>
                 </ul>
             </div>
 
-            <!-- RIGHT -->
             <div>
                 <h4 class="font-semibold text-gray-800 mb-4">
-                    Help Center
+                    Kontak
                 </h4>
-
-                <div class="space-y-3">
-                    <p>📧 support@hotelhub.id</p>
-                    <p>📞 +62 587-6655-4420</p>
-                    <p>📍 Bandung, Indonesia</p>
-                </div>
+                <p>📧 support@hotelhub.id</p>
+                <p>📞 +62 587-6655-4420</p>
             </div>
 
         </div>
 
-        <!-- BOTTOM -->
-        <div class="border-t">
-            <div class="max-w-7xl mx-auto px-6 py-6
-                        flex flex-col md:flex-row
-                        justify-between items-center
-                        text-sm text-gray-500">
-
-                <p>© 2026 HotelHub. All rights reserved.</p>
-
-                <div class="flex gap-6 mt-3 md:mt-0">
-                    <a href="#" class="hover:text-blue-600 transition">
-                        Privacy Policy
-                    </a>
-                    <a href="#" class="hover:text-blue-600 transition">
-                        Terms of Service
-                    </a>
-                </div>
-            </div>
+        <div class="border-t text-center py-6 text-sm text-gray-500">
+            © 2026 HotelHub. All rights reserved.
         </div>
     </footer>
-
-
-
 
     {{-- DATA DARI CONTROLLER (TIDAK DIUBAH) --}}
     <script>
@@ -276,63 +238,59 @@
                     const saved = window.bookmarkedHotelIds.includes(hotel.id);
 
                     list.innerHTML += `
-                        <div class="bg-white/90 backdrop-blur rounded-2xl shadow-lg overflow-hidden">
+                        <div class="hotel-card bg-white/90 backdrop-blur rounded-2xl shadow-lg overflow-hidden cursor-pointer
+                                     transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
 
                             <img src="${hotel.images?.[0]?.path
                                 ? '/storage/' + hotel.images[0].path
                                 : '/img/no-image.png'}"
-                                 class="w-full h-44 object-cover">
+                                 class="w-full h-44 object-cover transition-transform duration-500 hover:scale-110">
 
                             <div class="p-5">
 
-                                <!-- NAMA + BINTANG + BOOKMARK -->
-<div class="mb-2 flex justify-between items-start">
+                                <div class="mb-2 flex justify-between items-start">
 
-    <!-- KIRI: NAMA + BINTANG + LOKASI -->
-    <div>
-        <div class="flex items-center gap-2">
-            <h3 class="font-bold text-lg text-gray-800">
-                ${hotel.nama_hotel}
-            </h3>
+                                    <div>
+                                        <div class="flex items-center gap-2">
+                                            <h3 class="font-bold text-lg text-gray-800">
+                                                ${hotel.nama_hotel}
+                                            </h3>
 
-            <!-- BINTANG HOTEL -->
-            ${
-                Number(hotel.stars) > 0
-                    ? `<div class="flex text-yellow-400 text-sm leading-none">
-                            ${'★'.repeat(Number(hotel.stars))}
-                       </div>`
-                    : ''
-            }
-        </div>
+                                            ${
+                                                Number(hotel.stars) > 0
+                                                    ? `<div class="flex text-yellow-400 text-sm leading-none">
+                                                            ${'★'.repeat(Number(hotel.stars))}
+                                                    </div>`
+                                                    : ''
+                                            }
+                                        </div>
 
-        <!-- LOKASI -->
-        <p class="text-sm text-gray-500">
-            ${hotel.lokasi ?? ''}
-        </p>
-    </div>
+                                        <p class="text-sm text-gray-500">
+                                            ${hotel.lokasi ?? ''}
+                                        </p>
+                                    </div>
 
-    <!-- KANAN: BOOKMARK -->
-    <button
-        class="bookmark-btn ${saved ? 'saved' : ''}"
-        data-id="${hotel.id}">
-        <svg width="18" height="18" viewBox="0 0 24 24">
-            <path
-                d="M6 2h12v20l-6-3-6 3V2z"
-                stroke="currentColor"
-                stroke-width="1.5"
-                fill="currentColor"/>
-        </svg>
-    </button>
+                                    <button
+                                        class="bookmark-btn ${saved ? 'saved' : ''}"
+                                        data-id="${hotel.id}">
+                                        <svg width="18" height="18" viewBox="0 0 24 24">
+                                            <path
+                                                d="M6 2h12v20l-6-3-6 3V2z"
+                                                stroke="currentColor"
+                                                stroke-width="1.5"
+                                                fill="currentColor"/>
+                                        </svg>
+                                    </button>
 
-</div>
-                    
+                                </div>
 
                                 <p class="text-orange-600 font-bold mt-2">
                                     Rp ${Number(hotel.harga).toLocaleString('id-ID')} / malam
                                 </p>
 
                                 <a href="/hotels/${hotel.id}"
-                                   class="block mt-4 bg-blue-600 text-white text-center py-2 rounded-xl">
+                                   class="block mt-4 bg-blue-600 text-white text-center py-2 rounded-xl transition-all duration-300 
+                                          hover:bg-blue-700 hover:-translate-y-1 hover:scale-105 animate-fade-up">
                                     Lihat Detail
                                 </a>
                             </div>
@@ -385,7 +343,7 @@
         });
     </script>
 
-    <!-- STYLE BOOKMARK (TIDAK DIUBAH) -->
+    <!-- STYLE BOOKMARK & ANIMASI -->
     <style>
         .bookmark-btn {
             background: white;
@@ -400,6 +358,15 @@
         .bookmark-btn.saved svg {
             color: #ef4444;
         }
+
+        /* ANIMASI FADE UP */
+        @keyframes fadeUp {
+            from { opacity:0; transform: translateY(20px); }
+            to { opacity:1; transform: translateY(0); }
+        }
+        .animate-fade-up { animation: fadeUp 0.7s ease both; }
+        .animate-fade-up.delay-150 { animation-delay: 0.15s; }
+        .animate-fade-up.delay-300 { animation-delay: 0.3s; }
     </style>
 
 </x-app-layout>
